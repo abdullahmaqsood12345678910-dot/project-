@@ -1,54 +1,112 @@
-*{
- margin: 0;
- padding: 0;
- text-transform: capitalize;
+* {
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
 
 }
-.container{
+
+.container {
     width: 800px;
-    border: 2px solid black;
+    /* border: 2px solid black; */
     padding: 10px;
     margin: auto;
+    background-color: white;
+   
+    
 }
-header h1{
+.top{
+    border-top-right-radius: 20px;
+     border-top-left-radius: 20px;
+     padding-block-start: 20px;
+     box-shadow: 0px -10px 10px rgba(0, 0, 0, 0.25);
+}
+.full{
+    width:800px ;
+    border: 2px solid black;
+}
+body{
+    background-color: rgb(213, 211, 211);
+    padding-block: 50px
+    ;
+}
+
+header h1 {
     font-size: 2.5rem;
     word-spacing: -8px;
 }
-.header-p{
+
+.header-p {
     color: gray;
     font-size: 0.85rem;
     margin-block: 7px;
     letter-spacing: -0.5px;
 }
-.text{
+
+.text {
     padding-block: 20px;
 }
-form{
+
+form {
     display: flex;
     justify-content: space-around;
     align-items: center;
 }
-[type="text"],[type="date"],select,.form-btn{
-    padding:  10px 5px;
+
+[type="text"],
+[type="date"],
+select,
+.form-btn {
+    padding: 10px 5px;
     text-align: center;
     border-radius: 10px;
     border: 1px solid gray;
     outline: none;
- 
+
 }
-[type="text"]{
+
+[type="text"] {
     width: 40%;
-   
-    
+
+
 }
-.form-btn{
-  padding: 10px 10px;
-  width: 15%;
-  background-color: blue;
-  color: white;
-  transition: all  0.4s  ;
+
+.form-btn {
+    padding: 10px 10px;
+    width: 15%;
+    background-color: blue;
+    color: white;
+    transition: all 0.4s;
 }
-.form-btn:hover{
+
+.form-btn:hover {
     background-color: white;
     color: blue;
+}
+
+.filter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-btn {
+    width: 33%;
+    padding: 15px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: all 0.25s linear;
+}
+
+.filter-btn:hover {
+    background-color: rgb(181, 181, 223);
+    color: black;
+}
+
+.filter-btn:active {
+     background-color: blue;
+    color: white;
 }
