@@ -10,31 +10,31 @@
 
 <body>
     <header>
-            <div class="container top">
-                <h1>My Daily Tasks</h1>
-                <p class="header-p">Organize and track your daily priorities</p>
+        <div class="container top">
+            <h1>My Daily Tasks</h1>
+            <p class="header-p">Organize and track your daily priorities</p>
+        </div>
+        <div class="container text">
+            <div>
+                <form action="">
+                    <input type="text" placeholder="enter your task">
+                    <input type="date" re>
+                    <select name="priority" id="prior" aria-label="select priority">
+                        <option value="low">low priority</option>
+                        <option value="med">medium priority</option>
+                        <option value="high">high priority</option>
+                    </select>
+                    <button class="form-btn">add task</button>
+                </form>
             </div>
-            <div class="container text">
-                <div>
-                    <form action="">
-                        <input type="text" placeholder="enter your task">
-                        <input type="date" re>
-                        <select name="priority" id="prior" aria-label="select priority">
-                            <option value="low">low priority</option>
-                            <option value="med">medium priority</option>
-                            <option value="high">high priority</option>
-                        </select>
-                        <button class="form-btn">add task</button>
-                    </form>
-                </div>
+        </div>
+        <div class="container">
+            <div class="filter">
+                <button class="filter-btn">all</button>
+                <button class="filter-btn">active</button>
+                <button class="filter-btn">completed</button>
             </div>
-            <div class="container">
-                <div class="filter">
-                    <button class="filter-btn">all</button>
-                    <button class="filter-btn">active</button>
-                    <button class="filter-btn">completed</button>
-                </div>
-            </div>
+        </div>
     </header>
     <main>
         <div class="container samples">
@@ -46,8 +46,8 @@
 
                     <p>Complete Web Engineering Lab Assignment</p>
                     <div>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                        <span class="badge">high</span>
+                        <span>due : 2026-12-25</span>
                     </div>
                 </div>
                 <div class="btns">
@@ -61,10 +61,10 @@
                 </div>
                 <div class="title">
 
-                    <p>Complete Web Engineering Lab Assignment</p>
+                    <p>Review Media Queries & Responsive Layouts</p>
                     <div>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                        <span class="badge bad">medium</span>
+                        <span>due : 2026-12-25</span>
                     </div>
                 </div>
                 <div class="btns">
@@ -78,10 +78,11 @@
                 </div>
                 <div class="title">
 
-                    <p>Complete Web Engineering Lab Assignment</p>
+                    <p>
+                        Organize Desktop Project Folderst in vscode </p>
                     <div>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                        <span class="badge">high</span>
+                        <span>due : 2026-12-25</span>
                     </div>
                 </div>
                 <div class="btns">
@@ -95,10 +96,28 @@
                 </div>
                 <div class="title">
 
-                    <p>Complete Web Engineering Lab Assignment</p>
+                    <p id="para">
+                        Prepare Presentation Slides for Group Project</p>
                     <div>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                        <span class="badge ba">low</span>
+                        <span>due : 2026-12-25</span>
+                    </div>
+                </div>
+                <div class="btns">
+                    <button class="butt">edit</button>
+                    <button class="butt">delete</button>
+                </div>
+            </div>
+            <div class="first">
+                <div class="checkbox">
+                    <input type="checkbox" name="task" id="task">
+                </div>
+                <div class="title">
+
+                    <p>Review Media Queries & Responsive Layouts</p>
+                    <div>
+                        <span class="badge bad">medium</span>
+                        <span>due : 2026-12-25</span>
                     </div>
                 </div>
                 <div class="btns">

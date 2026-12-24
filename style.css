@@ -120,7 +120,7 @@ select,
 }
 .first{
     display: flex;
-    justify-content: start;
+    justify-content: space-between;
     align-items: center;
    
 
@@ -132,7 +132,7 @@ select,
     border-radius: 20px;
 }
 .first p{
-    font-size: 1.25rem;
+    font-size: 1rem;
     
    
 }
@@ -141,7 +141,7 @@ select,
     margin-right: 50px;
     display: flex;
     flex-direction: column;
-    gap: 10px ;
+    gap: 20px ;
 }
 [type="checkbox"]{
     transform: scale(1.5);
@@ -175,5 +175,12 @@ select,
    color: white;
    margin-right: 10px;
    font-size: 0.7rem;
+   font-weight: bold;
 }
-
+.bad{
+    background-color: orange;
+}
+.ba{
+    background-color: rgb(249, 85, 112);
+   
+}
