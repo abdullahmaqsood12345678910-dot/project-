@@ -10,31 +10,31 @@
 
 <body>
     <header>
-        <div class="container">
-            <h1>My Daily Tasks</h1>
-            <p class="header-p">Organize and track your daily priorities</p>
-        </div>
-        <div class="container text">
-            <div>
-                <form action="">
-                    <input type="text" placeholder="enter your task">
-                    <input type="date" re>
-                    <select name="priority" id="prior" aria-label="select priority">
-                        <option value="low">low priority</option>
-                        <option value="med">medium priority</option>
-                        <option value="high">high priority</option>
-                    </select>
-                    <button class="form-btn">add task</button>
-                </form>
+            <div class="container top">
+                <h1>My Daily Tasks</h1>
+                <p class="header-p">Organize and track your daily priorities</p>
             </div>
-        </div>
-        <div class="container">
-            <div>
-                <button>all</button>
-                <button>active</button>
-                <button>completed</button>
+            <div class="container text">
+                <div>
+                    <form action="">
+                        <input type="text" placeholder="enter your task">
+                        <input type="date" re>
+                        <select name="priority" id="prior" aria-label="select priority">
+                            <option value="low">low priority</option>
+                            <option value="med">medium priority</option>
+                            <option value="high">high priority</option>
+                        </select>
+                        <button class="form-btn">add task</button>
+                    </form>
+                </div>
             </div>
-        </div>
+            <div class="container">
+                <div class="filter">
+                    <button class="filter-btn">all</button>
+                    <button class="filter-btn">active</button>
+                    <button class="filter-btn">completed</button>
+                </div>
+            </div>
     </header>
     <main>
         <div class="container">
@@ -53,7 +53,7 @@
                     <button>delete</button>
                 </div>
             </div>
-             <div class="first">
+            <div class="first">
                 <div class="checkbox">
                     <input type="checkbox" name="task" id="task">
                 </div>
@@ -68,7 +68,7 @@
                     <button>delete</button>
                 </div>
             </div>
-             <div class="first">
+            <div class="first">
                 <div class="checkbox">
                     <input type="checkbox" name="task" id="task">
                 </div>
@@ -83,7 +83,7 @@
                     <button>delete</button>
                 </div>
             </div>
-             <div class="first">
+            <div class="first">
                 <div class="checkbox">
                     <input type="checkbox" name="task" id="task">
                 </div>
@@ -100,6 +100,7 @@
             </div>
         </div>
     </main>
+    </div>
     <footer></footer>
 
 </body>
