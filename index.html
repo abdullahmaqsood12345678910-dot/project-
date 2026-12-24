@@ -5,15 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
-        <div class="container">
+        <div class="container top">
             <h1>My Daily Tasks</h1>
-            <p>Organize and track your daily priorities</p>
+            <p class="header-p">Organize and track your daily priorities</p>
         </div>
-        <div class="container">
+        <div class="container text">
             <div>
                 <form action="">
                     <input type="text" placeholder="enter your task">
@@ -23,20 +24,20 @@
                         <option value="med">medium priority</option>
                         <option value="high">high priority</option>
                     </select>
-                    <button>add task</button>
+                    <button class="form-btn">add task</button>
                 </form>
             </div>
         </div>
         <div class="container">
-            <div>
-                <button>all</button>
-                <button>active</button>
-                <button>completed</button>
+            <div class="filter">
+                <button class="filter-btn">all</button>
+                <button class="filter-btn">active</button>
+                <button class="filter-btn">completed</button>
             </div>
         </div>
     </header>
     <main>
-        <div class="container">
+        <div class="container samples">
             <div class="first">
                 <div class="checkbox">
                     <input type="checkbox" name="task" id="task">
@@ -44,61 +45,89 @@
                 <div class="title">
 
                     <p>Complete Web Engineering Lab Assignment</p>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                    <div>
+                        <span class="badge">high</span>
+                        <span>due : 2026-12-25</span>
+                    </div>
                 </div>
                 <div class="btns">
-                    <button>edit</button>
-                    <button>delete</button>
+                    <button class="butt">edit</button>
+                    <button class="butt">delete</button>
                 </div>
             </div>
-             <div class="first">
+            <div class="first">
                 <div class="checkbox">
                     <input type="checkbox" name="task" id="task">
                 </div>
                 <div class="title">
 
-                    <p>Complete Web Engineering Lab Assignment</p>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                    <p>Review Media Queries & Responsive Layouts</p>
+                    <div>
+                        <span class="badge bad">medium</span>
+                        <span>due : 2026-12-25</span>
+                    </div>
                 </div>
                 <div class="btns">
-                    <button>edit</button>
-                    <button>delete</button>
+                    <button class="butt">edit</button>
+                    <button class="butt">delete</button>
                 </div>
             </div>
-             <div class="first">
+            <div class="first">
                 <div class="checkbox">
                     <input type="checkbox" name="task" id="task">
                 </div>
                 <div class="title">
 
-                    <p>Complete Web Engineering Lab Assignment</p>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                    <p>
+                        Organize Desktop Project Folderst in vscode </p>
+                    <div>
+                        <span class="badge">high</span>
+                        <span>due : 2026-12-25</span>
+                    </div>
                 </div>
                 <div class="btns">
-                    <button>edit</button>
-                    <button>delete</button>
+                    <button class="butt">edit</button>
+                    <button class="butt">delete</button>
                 </div>
             </div>
-             <div class="first">
+            <div class="first">
                 <div class="checkbox">
                     <input type="checkbox" name="task" id="task">
                 </div>
                 <div class="title">
 
-                    <p>Complete Web Engineering Lab Assignment</p>
-                    <span class="badge">high</span>
-                    <span>due : 2026-12-25</span>
+                    <p id="para">
+                        Prepare Presentation Slides for Group Project</p>
+                    <div>
+                        <span class="badge ba">low</span>
+                        <span>due : 2026-12-25</span>
+                    </div>
                 </div>
                 <div class="btns">
-                    <button>edit</button>
-                    <button>delete</button>
+                    <button class="butt">edit</button>
+                    <button class="butt">delete</button>
+                </div>
+            </div>
+            <div class="first">
+                <div class="checkbox">
+                    <input type="checkbox" name="task" id="task">
+                </div>
+                <div class="title">
+
+                    <p>Review Media Queries & Responsive Layouts</p>
+                    <div>
+                        <span class="badge bad">medium</span>
+                        <span>due : 2026-12-25</span>
+                    </div>
+                </div>
+                <div class="btns">
+                    <button class="butt">edit</button>
+                    <button class="butt">delete</button>
                 </div>
             </div>
         </div>
     </main>
+    </div>
     <footer></footer>
 
 </body>
