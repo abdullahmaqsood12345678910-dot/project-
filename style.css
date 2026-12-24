@@ -1,0 +1,54 @@
+*{
+ margin: 0;
+ padding: 0;
+ text-transform: capitalize;
+
+}
+.container{
+    width: 800px;
+    border: 2px solid black;
+    padding: 10px;
+    margin: auto;
+}
+header h1{
+    font-size: 2.5rem;
+    word-spacing: -8px;
+}
+.header-p{
+    color: gray;
+    font-size: 0.85rem;
+    margin-block: 7px;
+    letter-spacing: -0.5px;
+}
+.text{
+    padding-block: 20px;
+}
+form{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+[type="text"],[type="date"],select,.form-btn{
+    padding:  10px 5px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid gray;
+    outline: none;
+ 
+}
+[type="text"]{
+    width: 40%;
+   
+    
+}
+.form-btn{
+  padding: 10px 10px;
+  width: 15%;
+  background-color: blue;
+  color: white;
+  transition: all  0.4s  ;
+}
+.form-btn:hover{
+    background-color: white;
+    color: blue;
+}
