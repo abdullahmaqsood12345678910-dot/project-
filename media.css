@@ -14,31 +14,52 @@ form{
     text-align: center;
 }
 
-
-
-
-/* form{
-   display: grid;
-   grid-template-columns: repeat(4,100px);
-   grid-template-rows: repeat(3,50px);
-   justify-content: stretch;
-   border: 2px solid ;
+.top{
+    align-items: center;
+    text-align: center;
 }
-[type="text"]{
-    grid-row: 1/1;
-    grid-column: 1/5;
-    /* width: 200%; */
+
+.first{
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: space-between; */
+    padding-block: 30px;
+    width: 90%;
+    margin-inline: 0px;
+    gap: 40px;
 }
-/* [type="date"]{
-    grid-area: 2/1/2/2;}
-    select{
-        grid-area: 2/2/2/3;
+.btns {
+   margin-inline: 0px;
+   width: 90%;
+  justify-content: center;
+
+}
+.title {
+  margin-inline: 0px;
+ gap: 20px;
+
+
+
+}
+.butt {
+  width: 40%;
+}
+[type="checkbox"]{
+    display:none;
+}
+
+}
+
+@media(max-width:460px){
+    .container{
+        max-width: 300px;
     }
-.form-btn{
-    width: 200%;
-    grid-row: 3/3;
-   
-} */ */
+    
 
+.first{
+    margin-inline:0px ;
+    align-items: center;
+
+}
 
 }

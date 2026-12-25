@@ -11,7 +11,7 @@
 }
 
 .container {
-    width: 600px;
+    /* width: 600px; */
     /* border: 2px solid black; */
     padding: 10px 20px;
     margin: auto;
@@ -32,6 +32,7 @@
     /* padding-inline: 30px */
     ;
     box-shadow: 0px -10px 10px rgba(0, 0, 0, 0.25);
+    text-align: center;
 }
 
 .full {
@@ -41,7 +42,7 @@
 
 body {
     background-color: rgb(213, 211, 211);
-    padding-block: 50px;
+    /* padding-block: 50px; */
 }
 
 header h1 {
@@ -62,7 +63,7 @@ header h1 {
 
 form {
     display: flex;
-    justify-content: start;
+    justify-content: center;
     align-items: center;
     gap: 20px ;
 }
@@ -99,9 +100,9 @@ select,
 
 .filter {
     display: flex;
-    justify-content: start;
+    justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 20px;
 }
 
 .filter-btn {
@@ -161,6 +162,7 @@ select,
     display: flex;
     flex-direction: column;
     gap: 10px;
+    /* border: 2px solid ; */
 }
 
 [type="checkbox"] {
@@ -173,6 +175,7 @@ select,
     display: flex;
     gap: 10px;
     margin-left: 50px;
+    /* border: 2px solid; */
 }
 
 .butt {
