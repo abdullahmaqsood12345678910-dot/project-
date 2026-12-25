@@ -26,6 +26,7 @@ form{
     flex-direction: column;
     gap: 10px;
     padding: 0px;
+    align-items: center;
 }
 
 .first{
@@ -80,13 +81,14 @@ form{
     gap: 40px;
 
 }
-.samples{
+/* .samples{
     padding: 10px 10px 10px 30px;
-}
+} */
 .padding{
      display: flex;
     flex-direction: column;
     gap: 10px;
     padding: 0px;
+    align-items: center;
 }
 }
