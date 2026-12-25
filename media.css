@@ -104,7 +104,6 @@ form{
 }
 /* .samples{
     padding: 10px 10px 10px 30px;
-    /* border: 2px solid green; */
 }
 .padding{
      display: flex;
@@ -121,5 +120,4 @@ form{
     width: 33.33%;
     padding-inline: 10px;
      font-size: 0.8rem;
-}
 }
