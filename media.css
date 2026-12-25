@@ -18,8 +18,15 @@ form{
     align-items: center;
     text-align: center;
 }
+.padding{
+     display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0px;
+}
 
 .first{
+    display: flex;
     flex-direction: column;
     align-items: center;
     /* justify-content: space-between; */
@@ -57,9 +64,26 @@ form{
     
 
 .first{
-    margin-inline:0px ;
+    /* margin-inline:0px ;
     align-items: center;
+    padding: 10px 15px; */
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: space-between; */
+    padding-block: 30px;
+    width: 80%;
+    margin-inline: 0px;
+    gap: 40px;
 
 }
-
+.samples{
+    padding: 10px 10px 10px 30px;
+}
+.padding{
+     display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0px;
+}
 }
