@@ -13,6 +13,9 @@ form{
     width: 100%;
     text-align: center;
 }
+.filter-btn{
+    width: 33%;
+}
 
 .top{
     align-items: center;
@@ -60,6 +63,9 @@ form{
     margin-inline:0px ;
     align-items: center;
 
+}
+.filter-btn{
+    width: 33%;
 }
 
 }
