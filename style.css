@@ -16,6 +16,7 @@
     padding: 10px 20px;
     margin: auto;
     background-color: white;
+   
 
 
 }
@@ -35,17 +36,17 @@
     text-align: center;
 }
 
-.full {
-    width: 800px;
-    border: 2px solid black;
-}
+
 
 body {
     background-color: rgb(213, 211, 211);
     /* padding-block: 50px; */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
 }
 
-header h1 {
+ h1 {
     font-size: 2.5rem;
     word-spacing: -8px;
 }
