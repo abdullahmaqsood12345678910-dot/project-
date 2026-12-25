@@ -1,0 +1,44 @@
+@media(max-width:800px){
+.container{
+    width: 400px;
+}
+form{
+    flex-direction: column;
+    align-items: start;       
+}
+[type="text"],
+[type="date"],
+ select,
+.form-btn{
+    width: 100%;
+    text-align: center;
+}
+
+
+
+
+/* form{
+   display: grid;
+   grid-template-columns: repeat(4,100px);
+   grid-template-rows: repeat(3,50px);
+   justify-content: stretch;
+   border: 2px solid ;
+}
+[type="text"]{
+    grid-row: 1/1;
+    grid-column: 1/5;
+    /* width: 200%; */
+}
+/* [type="date"]{
+    grid-area: 2/1/2/2;}
+    select{
+        grid-area: 2/2/2/3;
+    }
+.form-btn{
+    width: 200%;
+    grid-row: 3/3;
+   
+} */ */
+
+
+}
